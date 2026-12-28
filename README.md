@@ -74,6 +74,7 @@ Table of Contents
 - [**LetsDefend**](https://letsdefend.io/) - Hands-on SOC Analyst training
 - [**attack_range**](https://github.com/splunk/attack_range) - The Splunk Attack Range is an open-source project maintained by the Splunk Threat Research Team. It builds instrumented cloud and local environments, simulates attacks, and forwards the data into a Splunk instance.
 - [**BlueTeam.Lab**](https://github.com/op7ic/BlueTeam.Lab) - The goal of this project is to provide the red and blue teams with the ability to deploy an ad-hoc detection lab to test various attacks and forensic artifacts on the latest Windows environment and then to get a 'SOC-like' view into generated data.
+- [**SOC Home Lab**](https://github.com/szzxli/soc-home-lab) - Hands-on blue-team labs: mini-SOC, phishing/IOC analysis, and KEV threat-hunting packs (87 packs, 268 CVEs tracked against CISA KEV), synthetic data only.
 
 ## Phishing Analysis
 - [**MxToolbox**](https://mxtoolbox.com/) - It will list MX records for a domain in priority order.
